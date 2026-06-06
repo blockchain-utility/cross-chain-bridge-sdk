@@ -1,0 +1,6 @@
+{
+  "name": "cross-chain-bridge-sdk",
+  "version": "1.0.0",
+  "description": "cross-chain-bridge-sdk — npm package",
+  "main": "index.js"
+}
